@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --color-primary: #2563EB;
+    --color-hero: #1D4ED8;
+    --color-background: #F0F5FB;
+    --color-surface: #fff;
+    --color-text: #0F172A;
+    --color-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-sun: #FDE68A;
+    --color-error: #DC2626;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1200px;
+    font-family: "Inter", sans-serif;
+    background-color: var(--color-background);
+}
+
+.company-header {
+    display: flex;
+    flex-direction: row;
+}
+
+#company-info {
+    display: flex;
+    flex-direction: column;
+}
