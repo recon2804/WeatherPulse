@@ -24,12 +24,86 @@ body {
     background-color: var(--color-background);
 }
 
+/* header */
 .company-header {
+    padding: 16px;
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 }
 
 #company-info {
     display: flex;
     flex-direction: column;
 }
+
+.temperature-switcher button {
+    margin: 0 4px;
+    padding: 0 8px;
+    background-color: var(--color-background);
+    border: none;
+    cursor: pointer;
+    color: var(--color-muted)
+}
+
+.temperature-is-active {
+    color: var(--color-text);
+    font-weight: 700;
+}
+
+/*Search section */
+.search-container {
+    display: flex;
+    flex-direction: row;
+    margin: 8px;
+    padding: 8px;
+    border-radius: 12px;
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    align-items: center; 
+    gap: 8px;
+}
+
+.search-container input {
+    height: 44px;
+    border-radius: 14px;
+    border: 2px solid var(--color-border);
+    padding: 8px 16px;
+    width: 100%;
+}
+
+/* Favourites */
+.favourites-container {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+/* Hero card */
+.hero-card-container {
+    background-color: var(--color-hero);
+    margin: 8px;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.hero-card-heading {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.min-max-container {
+    background-color: #3163d0;
+    display: flex;
+    flex-direction: row;
+}
+
+#max-value, #min-value {
+    display: flex;
+    flex-direction: row;
+    padding: 8px;
+
+}
+
+

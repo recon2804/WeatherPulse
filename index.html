@@ -9,13 +9,13 @@
 <body>
     <header>
         <div class="company-header">
-            svg
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun preview-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
             <div id="company-info">
                 <h1>WeatherPulse</h1>
                 <p>Počasí, ať jste kdekoliv.</p>
             </div>
             
-            <div>
+            <div class="temperature-switcher">
                 <button aria-label="switch-to-Celsius" type="button">°C</button>
                 <button aria-label="switch-to-Farhaiten" type="button">°F</button>
             </div>
@@ -23,36 +23,65 @@
     </header>
 
     <main>
-        <div>
-            <div>
-                svg
-                <input type="text" placeholder="Vyhledat město...">
-            </div>
+        <div class="search-container">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+            <input type="text" placeholder="Vyhledat město...">
         </div>
 
         <div>
-            <div>
-                svg
+            <div class="favourites-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star preview-icon"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>
                 <p>Oblíbená města</p>
             </div>
 
-            <div>
+            <div class="tags-container">
 
             </div>
         </div>
 
         <section>
-            <div>
+            <div class="hero-card-container">
+                <div class="hero-card-heading">
+                    <div class="hero-card-eyebrow">
+                        <p>Praha, Česko</p>
+                        <p> Úterý 22. prosince . 11:00</p>
+                    </div>
 
+                    <div>
+                        <button aria-label="add-favourite" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star preview-icon"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg></button>
+                    </div>
+                </div>
+
+                <p>Aktuální počasí</p>
+
+                <div>
+                    <h2>3°</h2>
+                    <h3>Polojasno</h3>
+                    <p>Pocitová teplota 0°</p>
+                    <img src="" alt="">
+                </div>
+
+                <div class="min-max-container">
+                    <div id="max-value">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up preview-icon"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+                        <p>Max. <span>-1°</span></p>
+                    </div>
+
+                    <div id="min-value">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down preview-icon"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                        <p>Min. <span>-1°</span></p>
+                    </div>
+                </div>
+                
             </div>
         </section>
 
         <section id="cards-container">
             <div class="detail-card">
                 <div>
-                    svg
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-thermometer preview-icon"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0"/></svg>
                     <p>Pocitová teplota</p>
-                    <p></p>
+                    <p>0°</p>
                 </div>
             </div>
 
