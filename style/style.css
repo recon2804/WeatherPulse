@@ -47,6 +47,9 @@ body {
 }
 
 .temperature-is-active {
+    background-color: var(--color-border) !important;
+    border-radius: 999px;
+    padding: 10px;
     color: var(--color-text);
     font-weight: 700;
 }
@@ -93,17 +96,82 @@ body {
     justify-content: space-between;
 }
 
+#add-favourite {
+    border: none;
+    background-color: var(--color-hero);
+}
+
 .min-max-container {
-    background-color: #3163d0;
+    background-color: var(--color-primary);
     display: flex;
     flex-direction: row;
+    border-radius: 12px;
+    justify-items: center;
+    justify-content: space-between;
 }
 
 #max-value, #min-value {
     display: flex;
     flex-direction: row;
     padding: 8px;
-
 }
 
+/* Cards conatiner */
+#cards-container{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    gap: 8px;
+    margin: 8px;
+}
 
+.detail-card {
+    background-color: var(--color-surface);
+    border-radius: 12px;
+    border: 2px solid var(--color-border);
+    padding: 8px;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Hourly forecast */
+.hourly-forecast-container, .weekly-forecast-container {
+    margin: 8px;
+    padding: 8px;
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: 12px;
+}
+
+#hourly-forecast, #weekly-forecast {
+    display: flex;
+    gap: 8px;
+}
+
+/* Weekly forecast */
+.weather-day-info {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr 2fr 2fr;
+    margin: 8px;
+    gap: 16px;
+    padding: 8px;
+}
+
+.temeprature-bar {
+    height: 5px;
+    width: 100%;
+    background-color:#DC2626 ;
+    border: 2px solid var(--color-text);
+}
+
+/* Footer */
+#page-footer {
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    justify-content: center;
+    text-align: center;
+}

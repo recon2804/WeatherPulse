@@ -16,8 +16,8 @@
             </div>
             
             <div class="temperature-switcher">
-                <button aria-label="switch-to-Celsius" type="button">°C</button>
-                <button aria-label="switch-to-Farhaiten" type="button">°F</button>
+                <button aria-label="switch-to-Celsius" type="button" class="degrees-switcher temperature-is-active" >°C</button>
+                <button aria-label="switch-to-Farhaiten" type="button" class="degrees-switcher">°F</button>
             </div>
         </div>
     </header>
@@ -25,7 +25,8 @@
     <main>
         <div class="search-container">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-            <input type="text" placeholder="Vyhledat město...">
+            <input type="text" id="search-engine" placeholder="Vyhledat město...">
+            <p id="searched-result"></p>
         </div>
 
         <div>
@@ -48,7 +49,7 @@
                     </div>
 
                     <div>
-                        <button aria-label="add-favourite" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star preview-icon"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg></button>
+                        <button aria-label="add-favourite" id="add-favourite" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star preview-icon"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg></button>
                     </div>
                 </div>
 
@@ -78,7 +79,7 @@
 
         <section id="cards-container">
             <div class="detail-card">
-                <div>
+                <div class="card-content">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-thermometer preview-icon"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0"/></svg>
                     <p>Pocitová teplota</p>
                     <p>0°</p>
@@ -86,33 +87,33 @@
             </div>
 
             <div class="detail-card">
-                <div>
-                    svg
-                    <p>vlhkost</p>
-                    <p></p>
+                <div class="card-content">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-droplets preview-icon"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05"/><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>
+                    <p>Vlhkost</p>
+                    <p>82%</p>
                 </div>
             </div>
 
             <div class="detail-card">
-                <div>
-                    svg
+                <div class="card-content"></div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wind preview-icon"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></svg>
                     <p>Rychlost větru</p>
-                    <p></p>
+                    <p>12 km/h</p>
                 </div>
             </div>
 
             <div class="detail-card">
-                <div>
-                    svg
+                <div class="card-content"></div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud-rain preview-icon"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/></svg>
                     <p>Srážky</p>
-                    <p></p>
+                    <p>0 mm</p>
                 </div>
             </div>
         </section>
 
-        <section>
-            <div>
-                svg
+        <section class="hourly-forecast-container">
+            <div id="hourly-forecast">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-8 preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l-4 2"/></svg>
                 <h3>Hodinová předpověď</h3>
             </div>
             
@@ -125,27 +126,23 @@
             </article>
         </section>
 
-        <section>
-            <div>
-                svg
+        <section class="weekly-forecast-container">
+            <div id="weekly-forecast">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days preview-icon"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></svg>
                 <h3>Předpověď na 7 dní</h3>
             </div>
 
-            <div>
-                <p></p>
-                svg
-                <p></p>
-                <p></p>
-                <span></span>
-                <p></p>
-                <hr>
+            <div class="weekly-forecast-data">
             </div>
         </section>
     </main>
     
-    <footer>
+    <footer id="page-footer">
         <p>Zdroj meteorologických dat: Open-Meteo</p>
         <p>© 2026 WeatherPulse</p>
     </footer>
 </body>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+<script src="js/search.js"></script>
 </html>
