@@ -1,12 +1,9 @@
 const weeklyDataContainer = document.querySelector(".weekly-forecast-data")
 
+
 async function loadWeather() {
   const url =
-    "https://api.open-meteo.com/v1/forecast" +
-    "?latitude=50.0755" +
-    "&longitude=14.4378" +
-    "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code" +
-    "&timezone=Europe%2FPrague";
+    "https://api.open-meteo.com/v1/forecast?latitude=50.08804&longitude=14.42076&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,weather_code,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7&utm_source=chatgpt.com"
 
   const response = await fetch(url);
   const data = await response.json();
