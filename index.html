@@ -23,10 +23,13 @@
     </header>
 
     <main>
-        <div class="search-container">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-            <input type="text" id="search-engine" placeholder="Vyhledat město...">
-            <p id="searched-result"></p>
+        <div class="search-wrapper">
+            <div class="search-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                <input type="text" id="search-engine" placeholder="Vyhledat město...">
+            </div>
+            
+            <ul id="city-suggesttions"></ul>
         </div>
 
         <div>
@@ -44,7 +47,7 @@
             <div class="hero-card-container">
                 <div class="hero-card-heading">
                     <div class="hero-card-eyebrow">
-                        <p>Praha, Česko</p>
+                        <h3 id="selected-city">Praha, Česko</h3>
                         <p> Úterý 22. prosince . 11:00</p>
                     </div>
 

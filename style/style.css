@@ -67,6 +67,46 @@ body {
     gap: 8px;
 }
 
+.search-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+#search-engine {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+#city-suggesttions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-top: none;
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+#city-suggesttions:empty {
+  display: none;
+}
+
+#city-suggesttions li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+#city-suggesttions li:hover {
+  background-color: #f0f0f0;
+}
+
 .search-container input {
     height: 44px;
     border-radius: 14px;
@@ -84,16 +124,24 @@ body {
 
 /* Hero card */
 .hero-card-container {
+    display: flex;
+    flex-direction: column;
     background-color: var(--color-hero);
     margin: 8px;
     padding: 16px;
     border-radius: 12px;
+    gap: 8px;
 }
 
 .hero-card-heading {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+}
+
+#selected-city {
+    color: var(--color-surface);
+    padding: 8px 0;
 }
 
 #add-favourite {

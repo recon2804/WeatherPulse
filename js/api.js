@@ -1,6 +1,4 @@
 const weeklyDataContainer = document.querySelector(".weekly-forecast-data")
-const searchInput = document.getElementById("search-engine")
-const searchedResult = document.getElementById("searched-result")
 
 async function loadWeather() {
   const url =
@@ -12,6 +10,8 @@ async function loadWeather() {
 
   const response = await fetch(url);
   const data = await response.json();
+
+  console.log(data)
 
   data.daily.time.forEach((datum, index) => {
     const weatherDiv = document.createElement("div")
@@ -95,4 +95,4 @@ async function loadWeather() {
   });
 }
 
-loadWeather();
+//loadWeather();
