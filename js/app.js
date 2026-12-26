@@ -1,14 +1,15 @@
-//=== DOM ===//
+// === DOM === //
 const degreesSwitcher = document.querySelectorAll(".degrees-switcher")
 const timeStamp = document.getElementById("time-stamp")
+const hourlyContainer = document.getElementById("hourly-details-card-container")
 
 degreesSwitcher.forEach( (oneSwitch) => {
     oneSwitch.addEventListener("click", () => {
-        if(oneSwitch.classList.contains(".temperature-is-active")){
-            oneSwitch.classList.remove(".temperature-is-active")
-        } else {
-            oneSwitch.classList.add(".temperature-is-active")
+        if(oneSwitch.classList.contains("temperature-is-active")){
+            oneSwitch.classList.remove("temperature-is-active")
         }
+        
+        oneSwitch.classList.add(".temperature-is-active")
     })
 })
 
@@ -86,4 +87,3 @@ let actualMontParsed = ""
     }
 
 timeStamp.textContent = `${actualWeekDayParsed}`+ ` ${actualDay}.` +`  ${actualMontParsed} ` + `${actualHour}:00`
-console.log(actualHour, actualDay, actualMonth)

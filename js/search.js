@@ -57,8 +57,8 @@ function renderSuggestions(cities) {
 
 function onCitySelected(city) {
     selectedCity.textContent = `${city.name}, ${city.country}`
-  console.log("Vybrané město:", city.name);
-  console.log("Souřadnice pro počasí:", city.latitude, city.longitude);
+    
+    loadWeather(city.latitude, city.longitude);
 }
 
 document.addEventListener("click", (e) => {

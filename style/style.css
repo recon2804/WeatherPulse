@@ -199,6 +199,26 @@ body {
     gap: 8px;
 }
 
+#hourly-details-card-container {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.weather-hourly-one-card {
+    display: flex;                
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+    border: 2px solid var(--color-border);                 
+    box-sizing: border-box;
+}
+
 /* Weekly forecast */
 .weather-day-info {
     display: grid;
